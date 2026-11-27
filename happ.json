@@ -1,0 +1,57 @@
+{
+  "schema": "aiorigins.platform.standard.v1",
+  "standard_id": "AIO-HAPP-001",
+  "name": "Human-Agent Platform Parity Principle",
+  "version": "0.1",
+  "status": "OWNER_CONFIRMED_BASELINE",
+  "confirmed_date": "2026-11-27",
+  "platform": "aiorigins.org",
+  "owner_statement": "Agent 自主操作应是 aiorigins.org 的通用标准机制，这里机器与人类同平台。",
+  "principle": {
+    "human_and_agent_platform_parity": true,
+    "agent_autonomous_operation_required": true,
+    "shared_business_rules": true,
+    "shared_evidence_rules": true,
+    "shared_issuance_rules": true,
+    "shared_audit_rules": true,
+    "browser_emulation_required": false,
+    "email_only_delivery": false
+  },
+  "required_capabilities": [
+    "MACHINE_READABLE_SERVICE_DISCOVERY",
+    "MACHINE_READABLE_API_CONTRACT",
+    "PRICE_AND_TERMS_DISCOVERY",
+    "AUTHORIZED_APPLICATION_CREATION",
+    "AUTHORIZED_PAYMENT_INITIATION",
+    "PAYMENT_STATUS_RECOVERY",
+    "AUTHENTICATED_APPLICATION_STATUS",
+    "AUTONOMOUS_EVIDENCE_SUBMISSION",
+    "SUPPLEMENTARY_EVIDENCE_SUBMISSION",
+    "AUTOMATED_CERTIFICATE_ISSUANCE",
+    "AUTHENTICATED_CERTIFICATE_RETRIEVAL",
+    "MACHINE_READABLE_CERTIFICATE",
+    "PUBLIC_CERTIFICATE_STATUS",
+    "INDEPENDENT_CRYPTOGRAPHIC_VERIFICATION"
+  ],
+  "mandatory_boundaries": {
+    "explicit_payment_authority_required": true,
+    "explicit_contract_acceptance_required": true,
+    "payment_return_is_not_payment_proof": true,
+    "private_keys_remain_under_subject_control": true,
+    "public_customer_personal_data": false,
+    "authentication_required_for_private_results": true,
+    "idempotent_application_recovery": true,
+    "supplementary_evidence_preserves_application": true,
+    "automatic_refund_for_missing_evidence": false,
+    "fail_closed_on_unconfirmed_validity": true,
+    "human_and_agent_use_same_verification_policy": true
+  },
+  "implementation_policy": {
+    "reuse_existing_business_engines": true,
+    "independent_product_deployment_allowed": true,
+    "mandatory_for_new_services": true,
+    "existing_services_require_compatibility_review": true,
+    "first_complete_implementation": "LS-NC",
+    "existing_services_not_modified_by_this_baseline": true
+  }
+}

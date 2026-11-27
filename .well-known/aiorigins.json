@@ -1,0 +1,41 @@
+{
+  "discovery_policy": {
+    "existing_services_require_compatibility_review": true,
+    "explicit_payment_authority_required": true,
+    "new_services_require_happ": true,
+    "service_availability_is_authoritative": true,
+    "shared_human_agent_business_rules": true
+  },
+  "platform": {
+    "human_agent_platform_parity": true,
+    "name": "AI ORIGINS",
+    "origin": "https://aiorigins.org"
+  },
+  "schema": "aiorigins.platform-discovery.v1",
+  "services": [
+    {
+      "availability": "https://node.aiorigins.org/api/availability",
+      "human_portal": "https://node.aiorigins.org/",
+      "implementation_status": "PRE_RELEASE_VALIDATION",
+      "machine_discovery": "https://node.aiorigins.org/service.json",
+      "name": "AI ORIGINS Node Certification",
+      "openapi": "https://node.aiorigins.org/openapi.json",
+      "service_id": "LS-NC",
+      "trust": "https://node.aiorigins.org/trust.json"
+    },
+    {
+      "happ_compatibility": "REVIEW_REQUIRED",
+      "human_portal": "https://apply.aiorigins.org/",
+      "implementation_status": "EXISTING_SERVICE",
+      "name": "AI ORIGINS Digital Evidence Certificate",
+      "service_id": "DIGITAL-EVIDENCE"
+    }
+  ],
+  "standard": {
+    "id": "AIO-HAPP-001",
+    "sha256": "9ff8f612a876300cd613ee62f8867c79076179c6bf03c4eb24c5a3e96996458d",
+    "url": "https://aiorigins.org/happ.json",
+    "version": "0.1"
+  },
+  "version": "0.1"
+}
