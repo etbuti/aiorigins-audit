@@ -16,7 +16,7 @@
     {
       "availability": "https://node.aiorigins.org/api/availability",
       "human_portal": "https://node.aiorigins.org/",
-      "implementation_status": "PRE_RELEASE_VALIDATION",
+      "implementation_status": "LIVE",
       "machine_discovery": "https://node.aiorigins.org/service.json",
       "name": "AI ORIGINS Node Certification",
       "openapi": "https://node.aiorigins.org/openapi.json",
